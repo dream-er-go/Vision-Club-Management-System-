@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+<div class="logo-section">
+<div class="logo">VA</div>
+<div class="title">Vision Club Management System</div>
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+<li><a href="register.html">Register</a></li>
+</ul>
+</div>
+
+<div class="sidebar">
+<h2>Login Panel</h2>
+
+<div class="calendar">
+<h3>Current Time</h3>
+<div id="date"></div>
+</div>
+
+<a href="register.html">Create Account</a>
+<a href="index.html">Back Home</a>
+</div>
+
+<div class="main-content">
+
+<h1>Student Login System</h1>
+
+<p>
+Login using the email and password that you used during registration.
+</p>
+
+<form onsubmit="loginUser(event)">
+
+<input type="email" id="loginEmail" placeholder="Enter Email" required>
+
+<input type="password" id="loginPassword" placeholder="Enter Password" required>
+
+<button type="submit">Login</button>
+
+</form>
+
+<br>
+
+<h2>Features</h2>
+
+<p>✔ Student Authentication</p>
+<p>✔ Local Storage Database</p>
+<p>✔ Password Validation</p>
+<p>✔ Redirect to Home Page</p>
+
+</div>
+
+<footer>
+<p>Vision Academy Club Management System</p>
+<p>Email: visionacademy@gmail.com</p>
+<p>© 2026 Vision Academy</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

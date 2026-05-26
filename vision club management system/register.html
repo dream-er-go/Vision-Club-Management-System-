@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+<div class="logo-section">
+<div class="logo">VA</div>
+<div class="title">Vision Club Management System</div>
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+<li><a href="register.html">Register</a></li>
+</ul>
+</div>
+
+<div class="sidebar">
+<h2>Registration</h2>
+
+<div class="calendar">
+<h3>Live Calendar</h3>
+<div id="date"></div>
+</div>
+
+<a href="login.html">Already Registered?</a>
+</div>
+
+<div class="main-content">
+<h1>Student Registration Form</h1>
+
+<form onsubmit="registerUser(event)">
+
+<input type="text" id="fullname" placeholder="Full Name" required>
+
+<input type="email" id="email" placeholder="Email" required>
+
+<input type="password" id="password" placeholder="Password" required>
+
+<select id="role" required>
+<option value="">Select Role</option>
+<option>Student</option>
+<option>Club Leader</option>
+<option>Teacher</option>
+<option>Administrator</option>
+</select>
+
+<select id="club" required>
+<option value="">Select Club</option>
+<option>Coding Club</option>
+<option>Medicine Club</option>
+<option>MAU Club</option>
+<option>Environmental Club</option>
+<option>Newspaper Club</option>
+<option>Paragon Club</option>
+<option>Agriculture Club</option>
+<option>Psychology Club</option>
+<option>Art Club</option>
+<option>Mini Media Club</option>
+<option>Charity Club</option>
+<option>Science and Technology Club</option>
+<option>Voice of Animal Club</option>
+</select>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+<footer>
+<p>Email: visionacademy@gmail.com</p>
+<p>© 2026 Vision Academy</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
